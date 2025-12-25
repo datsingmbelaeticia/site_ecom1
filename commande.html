@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=lato">
+    <title>site de l'atélier d'ivana fashion style</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scritp.js"></script>
+    <title>site d'Yvana</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            max-width: 500px;
+            width: 100%;
+        }
+        h2 { 
+            text-align: center; 
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-weight: bold;
+        }
+        input, select { 
+            width: 100%; 
+            padding: 12px; 
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        button { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white; 
+            padding: 15px; 
+            width: 100%; 
+            border: none; 
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        button:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+        .required { color: red; }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="50px">
+
+    <div class="container-fluid" id="index">
+        <nav class="navbar navbar-inverse">
+            <div class="container-fluid">
+    
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#monMenu">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="#">Nom du site</a>
+                </div>
+                <div class="collapse navbar-collapse" id="monMenu">
+                    <ul class="nav navbar-nav">
+                        <li><a href="index.html">acceuil</a></li>
+                        <li><a href="catalogue.html">catalogue</a></li>
+                        <li><a href="commande.html">commande</a></li>
+                        <li><a href="formation.html">formation</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav><br><br><br>
+
+
+
+    <div class="container">
+
+        <a href="index.html">
+            <button class="boutton1" type="button"><span class="glyphicon glyphicon-arrow-left	glyphicon glyphicon-home"></span>Retour à l'accueil</button>
+        </a>
+        <a href="catalogue.html">
+            <button class="boutton1" type="button"><span class="glyphicon glyphicon-arrow-left	glyphicon glyphicon-home"></span>continuer à explorer nos offres speciales</button>
+        </a>
+
+        <h2 style="text-transform: uppercase;"><strong><u>📋 Merci de passer votre commande</u></strong></h2>
+        
+        <form action="traiter_commande.php" method="POST">
+            
+            <div class="form-group">
+                <label>Nom <span class="required">*</span></label>
+                <input type="text" name="nom" placeholder="Votre nom" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Prénom <span class="required">*</span></label>
+                <input type="text" name="prenom" placeholder="Votre prénom" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Email <span class="required">*</span></label>
+                <input type="email" name="email" placeholder="exemple@email.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Téléphone <span class="required">*</span></label>
+                <input type="tel" name="telephone" placeholder="0712345678" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Produit <span class="required">*</span></label>
+                <select name="produit" required>
+                    <option value="">-- Choisir un produit --</option>
+                    <option value="Produit A - 5000 FCFA">Produit A - 5000 FCFA</option>
+                    <option value="Produit B - 10000 FCFA">Produit B - 10000 FCFA</option>
+                    <option value="Produit C - 15000 FCFA">Produit C - 15000 FCFA</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>date de commande</label>
+                <input type="date" name="date" placeholder="La date de votre commande">
+            </div>
+            
+            
+            <div class="form-group">
+                <label>Adresse de livraison</label>
+                <input type="text" name="adresse" placeholder="Votre adresse">
+            </div>
+            
+            <button type="submit">✓ validez votre commande</button>
+            
+        </form>
+    </div>
+
+    <section class="sec-foot">
+        <a href="#index">
+            <span class="glyph glyphicon glyphicon-chevron-up"></span>
+        </a>
+        <footer class="foot">@ 2025 votre entreprise. Tous droits réservés.</footer><br><br>
+    </section>
+</body>
+</html>
